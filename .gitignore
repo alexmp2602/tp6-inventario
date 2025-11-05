@@ -1,0 +1,9 @@
+# Java / general
+*.class
+*.log
+/.idea/
+/.vscode/
+/out/
+/build/
+/target/
+*.iml
